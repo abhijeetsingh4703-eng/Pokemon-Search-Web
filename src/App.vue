@@ -22,7 +22,7 @@ export default {
   data () {
     return {
       searchTerm: '',
-      pokemon: null
+      pokemon: ''
     }
   },
   methods: {
@@ -45,7 +45,7 @@ export default {
     },
     resetPokemon () {
       this.searchTerm = '' // Clear the search term
-      this.pokemon = null
+      this.pokemon = ''
     }
   }
 }
